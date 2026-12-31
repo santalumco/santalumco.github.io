@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Santalum tree protection (Copy)</title>
+<meta name="claude:search" content="The website of Santalum, a small solar device that protects sandalwood trees from theft. It opens on a living, misty plantation valley where visitors move a round lens to see every protected tree as a point of gold light and find the one that has fallen. A second lens finds the device itself, camouflaged as bark on a trunk. Bold condensed type, few words, close product pictures and a short contact form.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<style>
+/* One living picture, one typeface, four colours: forest, white, heartwood gold, alarm red. */
+:root{color-scheme:light;--forest:#0d1f1c;--ink:#10201c;--gold:#f0b65c;--red:#d5321e;--mute:#a5b5ae;--p:max(5vw,20px);--f:"Anek Latin",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--forest);color:#fff;font:400 18px/1.5 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,figure{margin:0}img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,.big{font-weight:640;font-stretch:78%;letter-spacing:-.028em;text-wrap:balance}
+h2{font-size:clamp(44px,7vw,124px);line-height:.9}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:4px 30px 0;border:0;border-radius:4px;background:#fff;color:var(--ink);font:600 18px/1 var(--f);text-decoration:none;cursor:pointer;transition:background .2s}.btn:hover{background:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+#top{--fx:62%;position:relative;overflow:hidden;isolation:isolate;height:max(640px,100svh);max-height:1250px;touch-action:pan-y;background:#b59f86}
+#top>img,#top>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx) 50%;z-index:-3;max-width:none}
+#top>canvas{z-index:-2;opacity:0;transition:opacity .6s}#top.live>canvas{opacity:1}
+#top>.view{clip-path:circle(var(--r,130px) at var(--x,68%) var(--y,78%))}
+nav{display:flex;align-items:center;gap:36px;padding:22px var(--p)}
+nav a{text-decoration:none;font-weight:560;min-height:44px;display:inline-flex;align-items:center;color:var(--ink)}nav a:not(.name):hover{text-decoration:underline;text-underline-offset:6px}
+.name{margin-right:auto;font-size:30px;font-weight:700!important;font-stretch:84%;letter-spacing:-.025em}
+h1{padding:clamp(6px,3vh,40px) var(--p) 0;font-size:clamp(54px,min(9.600vw,17vh),184px);line-height:.85;color:var(--ink)}
+h1 span{display:block}
+#top .say{position:absolute;left:var(--p);bottom:clamp(28px,5.500vh,60px);max-width:430px}
+#top .say p{font-weight:520;font-size:clamp(19px,1.500vw,23px);line-height:1.32;margin-bottom:22px;text-shadow:0 1px 18px #0b1a10}
+#top .say::before{content:"";position:absolute;inset:-90px -220px -80px -200px;background:radial-gradient(closest-side,#0b1a12c4,#0b1a1200);z-index:-1}
+#tag{position:absolute;left:0;top:0;padding:8px 14px 5px;border-radius:4px;background:var(--forest);color:var(--gold);font-weight:580;font-size:16px;line-height:1.2;white-space:nowrap;pointer-events:none;will-change:transform;transition:background .2s}#tag.hot{background:var(--red);color:#fff}
+
+#why{background:#fff;color:var(--ink);padding:clamp(96px,13vw,230px) var(--p)}
+#why p{font-weight:560;font-stretch:84%;font-size:clamp(33px,4.900vw,86px);line-height:1.02;letter-spacing:-.024em;max-width:21em;text-wrap:pretty}
+
+#find{--fx:62%;position:relative;overflow:hidden;isolation:isolate;height:max(640px,min(100svh,60vw));color:var(--ink);background:#c79b56;touch-action:pan-y}
+#find img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:var(--fx) 50%;z-index:-2}#find .view{z-index:-1;clip-path:circle(var(--r,130px) at var(--x,63%) var(--y,52%))}
+.stage{position:absolute;inset:0;z-index:-1;overflow:hidden}
+#find .ring{position:absolute;left:0;top:0;width:calc(var(--r,130px)*2);height:calc(var(--r,130px)*2);border:3px solid #fff;border-radius:50%;pointer-events:none;box-shadow:0 0 34px #1d0f05a8;translate:calc(var(--x,63vw) - 50%) calc(var(--y,50%) - 50%)}
+#find div{padding:clamp(56px,7vw,120px) var(--p);width:min(52vw,820px)}#find p{margin-top:22px;max-width:25em;font-weight:520;font-size:clamp(18px,1.500vw,23px);line-height:1.36}
+#studio{position:relative;background:#241a12}#studio img{width:100%;height:min(62vw,900px);object-fit:cover}#studio p{position:absolute;left:var(--p);bottom:clamp(24px,3vw,48px);font-weight:540;font-size:clamp(18px,1.500vw,23px);max-width:24em;line-height:1.35}
+#does{padding:clamp(80px,9vw,160px) var(--p)}
+#does div{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px 5vw;align-items:end;padding:clamp(26px,3vw,50px) 0;border-bottom:1px solid #ffffff2e}#does div:last-child{border:0}
+#does h2{font-size:clamp(60px,10.500vw,190px);line-height:.82}#does p{font-size:clamp(19px,1.700vw,27px);line-height:1.32;color:#dce5e0;max-width:25em}
+
+#device{position:relative;background:#1f130b;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}
+#device figure{position:relative;min-height:min(74vw,1000px)}#device img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 58%}
+#device .t{display:flex;flex-direction:column;justify-content:center;padding:clamp(60px,6vw,110px) var(--p) clamp(60px,6vw,110px) 5vw}
+#device .t>p{margin-top:22px;max-width:32em;color:#e3d5c6;font-size:clamp(18px,1.350vw,21px);line-height:1.42}
+#device dl{display:grid;grid-template-columns:1fr 1fr;gap:24px 3vw;margin-top:clamp(34px,4vw,64px)}#device dt{font-weight:640;font-stretch:88%;font-size:clamp(22px,1.800vw,29px);line-height:1.1;color:var(--gold)}#device dd{margin-top:3px;line-height:1.35;color:#e3d5c6}
+
+#talk{position:relative;background:#0a1819;padding:clamp(80px,9vw,160px) var(--p) 0;overflow:hidden;isolation:isolate}
+#talk .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px 6vw}#talk .in>div p{margin-top:20px;color:#cfdad5;max-width:30em}
+form{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-content:start}label{display:block;font-weight:540;margin-bottom:6px}
+input{width:100%;min-height:56px;padding:14px 16px 10px;border:1px solid #6d8880;border-radius:4px;background:#122a28;color:#fff;font:400 18px/1.4 var(--f)}input:focus-visible{outline:2px solid var(--gold);outline-offset:0}
+form .btn{justify-self:start}#out{grid-column:1/-1;background:#fff;color:var(--ink);padding:22px;border-radius:4px;outline:0}#out[hidden]{display:none}#out pre{font:400 17px/1.5 var(--f);white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 14px}#out .btn{background:var(--ink);color:#fff}#out .btn:hover{background:#274a42}#out small{display:block;margin-top:12px;font-size:15px}
+footer{position:relative;margin:clamp(40px,5vw,90px) calc(var(--p)*-1) 0;padding:clamp(110px,15vw,280px) var(--p) 26px;isolation:isolate;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px}
+footer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;z-index:-1;-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%)}
+footer .big{font-size:clamp(84px,21vw,390px);line-height:.72;margin-left:-.03em}footer small{font-size:15px;max-width:30em;background:#0a1819e6;padding:8px 12px 5px;border-radius:4px}
+@media(max-width:820px){nav a:not(.name):not(.keep){display:none}#top{--fx:72%}h1{font-size:clamp(50px,16.200vw,120px)}#top>img,#top>canvas{height:calc(100% - 190px)}#top .say{left:0;right:0;bottom:0;max-width:none;min-height:192px;padding:22px var(--p) 24px;background:var(--forest)}#top .say::before{display:none}#top .say p{text-shadow:none}
+ #does div,#device,#talk .in{grid-template-columns:minmax(0,1fr)}#device figure{min-height:0;aspect-ratio:1/1.050}#device .t{padding-inline:var(--p)}}
+@media(max-width:820px){#find{--fx:70%;height:auto;display:flex;flex-direction:column;background:var(--gold)}#find div{width:auto;order:-1;padding-block:64px 34px}#find .stage{position:relative;height:118vw;z-index:0}#studio p{position:static;padding:22px var(--p) 40px}}
+@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header id="top">
+ <img src="img/valley.jpg" alt="Rows of sandalwood trees on red earth below misty hills in golden light" fetchpriority="high"><img class="view" src="img/view.jpg" alt=""><canvas aria-hidden="true"></canvas>
+ <nav aria-label="Main"><a class="name" href="#top">Santalum</a><a href="#does">What it does</a><a href="#device">The device</a><a class="keep" href="#talk">Talk to us</a></nav>
+ <h1><span>Steal this tree</span><span>and it calls home</span></h1>
+ <div class="say"><p>Santalum protects sandalwood from theft, one small device on every tree.</p><a class="btn" href="#talk">Protect your plantation</a></div>
+ <div id="tag" aria-hidden="true"></div>
+</header>
+<main>
+<section id="why"><p>Sandalwood takes about fifteen years to grow and one night to steal. By morning the wood is gone, and nothing on it says it was yours. We are changing that.</p></section>
+<section id="find"><span class="stage"><img src="img/hidden.jpg" loading="lazy" alt="A sandalwood trunk in golden mist. A bark-textured device is hidden on it"><img class="view" src="img/shown.jpg" loading="lazy" alt=""><i class="ring" aria-hidden="true"></i></span>
+ <div><h2>Find it before a thief does</h2><p>Santalum wears the bark of the tree it protects. Move the lens over the trunk to see where it is.</p></div></section>
+<section id="does">
+ <div><h2>Alert</h2><p>The tree goes down and your phone tells you, wherever you are.</p></div>
+ <div><h2>Follow</h2><p>See where the wood is being taken, and send the police there.</p></div>
+ <div><h2>Prove</h2><p>Every tree carries an ID that belongs to you. Stolen wood has nothing to show a buyer.</p></div>
+</section>
+<section id="device"><figure><img src="img/bark.jpg" loading="lazy" alt="Close view of the device on the trunk. Its face is textured like bark and three thin dark solar strips sit in the cracks"></figure>
+ <div class="t"><h2>Bark outside, alarm inside</h2><p>The case is shaped and coloured to match the trunk it sits on. It stays asleep until the tree tips past 45 degrees. Then it alerts you and starts tracking.</p>
+ <dl><div><dt>Hidden solar</dt><dd>Thin strips that sit like cracks in the bark</dd></div><div><dt>Own SIM</dt><dd>Works over the mobile network</dd></div><div><dt>GPS</dt><dd>Off until the tree goes down</dd></div><div><dt>Secure ID</dt><dd>One tag, one tree, one owner</dd></div></dl></div></section>
+
+</main>
+<section id="talk"><div class="in"><div><h2>Be one of the first</h2><p>We are choosing the first sandalwood plantations to work with.</p></div>
+<form id="f"><div><label for="who">Name</label><input id="who" autocomplete="name" required></div><div><label for="tel">Phone</label><input id="tel" type="tel" autocomplete="tel" required></div><div><label for="where">Plantation location</label><input id="where" required></div><div><label for="many">Number of trees</label><input id="many" inputmode="numeric" required></div><button class="btn">Request a call</button>
+<div id="out" hidden tabindex="-1"><pre></pre><button type="button" class="btn" id="copy">Copy</button><small>This preview has no inbox yet, so nothing has been sent.</small></div></form></div>
+<footer><img src="img/view.jpg" loading="lazy" alt=""><div class="big">Santalum</div><small>In development. Pictures and details show the planned design.</small></footer></section>
+<script>
+{
+const $=s=>document.querySelector(s),lerp=(a,b,t)=>a+(b-a)*t,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const HOT=[/*HOT*/0.6652,0.8361/*END*/],sec=$('#top'),cv=$('#top canvas'),tag=$('#tag');
+const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+const FS=`precision highp float;uniform vec2 R,L,M,O;uniform float T,F,Q,D;uniform sampler2D A,H,Z;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+vec2(3.1,1.7);a*=.5;}return s;}
+void main(){vec2 px=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y);float ra=R.x/R.y,ia=16./9.;vec2 uv=px/R;
+ if(ra<ia){float w=ra/ia;uv.x=uv.x*w+(1.-w)*F;}else{float w=ia/ra;uv.y=uv.y*w+(1.-w)*.5;}
+ float d=1.-texture2D(Z,uv).r;vec2 q=uv;for(int i=0;i<4;i++){q=(uv-.5)*.985+.5+M*(d-.4);d=1.-texture2D(Z,q).r;}
+ vec3 c=texture2D(A,q).rgb;float far=1.-d;
+ float w1=fb(vec2(q.x*3.4-T*.030,q.y*9.+T*.008)),w2=fb(vec2(q.x*6.+T*.018+7.,q.y*15.));
+ float b=smoothstep(.40,.56,q.y)*smoothstep(.80,.66,q.y);float m=b*smoothstep(.34,.72,w1*.65+w2*.40);vec3 fog=mix(vec3(.80,.80,.82),vec3(.99,.83,.64),smoothstep(.35,1.,q.x));c=mix(c,fog,m*.72*smoothstep(.28,.55,far));
+ float s=fb(vec2(q.x*2.2-T*.012,q.y*4.));c+=vec3(.10,.065,.025)*smoothstep(.45,.75,s)*smoothstep(.55,.1,q.y);
+ float r=distance(px,L);if(r<Q+34.*D){float a=smoothstep(Q+.8*D,Q-.8*D,r);vec2 e=(px-L)/Q;vec2 z=q-e*pow(clamp(r/Q,0.,1.),6.)*.014;vec3 t=texture2D(H,z).rgb;
+  float gl=max(t.r-t.b,0.);t*=1.+gl*.55*sin(T*1.7+h(floor(z*vec2(180.,110.)))*6.28);
+  vec2 k=(z-O)*vec2(16./9.,1.);float dist=length(k);float pu=fract(T*.45);t+=vec3(1.,.16,.07)*(exp(-dist*dist*5200.)*1.6+exp(-dist*46.)*.55);t+=vec3(1.,.22,.12)*smoothstep(.0028,.0,abs(dist-pu*.075))*(1.-pu);
+  t*=1.-.4*pow(clamp(r/Q,0.,1.),9.);c=mix(c*(1.-.34*smoothstep(Q+30.*D,Q,r)),t,a);c=mix(c,vec3(1.),smoothstep(1.9*D,.8*D,abs(r-Q)));}
+ gl_FragColor=vec4(c,1.);}`;
+let W=1,H=1,rad=140,foc=.62,see=true,ptr=null,L=null,M=[0,0],gl=null,U={},raf=0,was=null;const t0=performance.now();
+const pos=(u,v)=>{const ia=16/9,ra=W/H;if(ra<ia){const w=ra/ia;return[(u-(1-w)*foc)/w*W,v*H]}const w=ia/ra;return[u*W,(v-(1-w)*.5)/w*H]};
+const size=()=>{W=sec.clientWidth;H=cv.clientHeight;foc=W<=820?.72:.62;rad=W<=820?Math.max(88,W*.27):Math.max(120,Math.min(205,W*.108));const d=Math.min(devicePixelRatio||1,1.5);cv.width=W*d;cv.height=H*d;sec.style.setProperty('--r',rad+'px');if(raf)cancelAnimationFrame(raf);draw(performance.now())};
+const draw=now=>{raf=0;const t=(now-t0)/1000,h=pos(...HOT);let k=calm?0:Math.max(0,Math.min(1,(-Math.cos(t*.42)-.05)/.95));k=k*k*(3-2*k);
+ const lift=W<=820?-H*.10:0,home=[h[0]-(W<=820?-W*.05:0),h[1]+lift*0],goal=ptr||[home[0]+k*Math.min(W*.17,250)*(W<=820?-.7:1),home[1]-k*H*.13+(calm?0:Math.sin(t*.8)*4)];
+ if(!L||calm)L=[...goal];const s=ptr?.17:.05;L=[lerp(L[0],goal[0],s),lerp(L[1],goal[1],s)];const mt=calm?[0,0]:[(L[0]/W-.5)*.016,(L[1]/H-.5)*.009];M=[lerp(M[0],mt[0],.05),lerp(M[1],mt[1],.05)];
+ const on=Math.hypot(L[0]-h[0],L[1]-h[1])<rad*.9;if(on!==was){was=on;tag.textContent=on?'Tree 27 is down. Tracking now':'All trees standing';tag.classList.toggle('hot',on)}
+ const tw=tag.offsetWidth;let ty=L[1]-rad-46;if(ty<80)ty=L[1]+rad+12;tag.style.transform=`translate(${Math.max(10,Math.min(W-tw-10,L[0]-tw/2))}px,${ty}px)`;
+ if(gl){const d=cv.width/W;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform2f(U.L,L[0]*d,L[1]*d);gl.uniform2f(U.M,...M);gl.uniform2f(U.O,...HOT);gl.uniform1f(U.T,calm?9:t+9);gl.uniform1f(U.F,foc);gl.uniform1f(U.Q,rad*d);gl.uniform1f(U.D,d);gl.drawArrays(gl.TRIANGLES,0,3)}else{sec.style.setProperty('--x',L[0]+'px');sec.style.setProperty('--y',L[1]+'px')}
+ if(see&&!calm)raf=requestAnimationFrame(draw)};
+const kick=()=>{if(!raf&&see)raf=requestAnimationFrame(draw)};
+sec.addEventListener('pointermove',e=>{if(e.target.closest('a,.say,nav')){ptr=null;return}const b=sec.getBoundingClientRect();ptr=[e.clientX-b.left,e.clientY-b.top-(e.pointerType==='touch'?rad*.6:0)];kick()});
+sec.addEventListener('pointerleave',()=>{ptr=null;kick()});
+const io=new IntersectionObserver(([e])=>{see=e.isIntersecting;see?kick():(cancelAnimationFrame(raf),raf=0)});io.observe(sec);const ro=new ResizeObserver(size);ro.observe(sec);
+const load=async u=>{const r=await fetch(u);if(!r.ok)throw 0;const b=await r.blob();try{return await createImageBitmap(b)}catch{const i=new Image;i.src=URL.createObjectURL(b);await i.decode();return i}};
+(async()=>{try{const g=cv.getContext('webgl',{antialias:false,alpha:false});if(!g)return;const ims=await Promise.all(['valley.jpg','view.jpg','depth.webp'].map(x=>load('img/'+x)));
+ const pr=g.createProgram();for(const[k,s]of[[g.VERTEX_SHADER,VS],[g.FRAGMENT_SHADER,FS]]){const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))throw g.getShaderInfoLog(o);g.attachShader(pr,o)}g.linkProgram(pr);g.useProgram(pr);
+ g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const a=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(a);g.vertexAttribPointer(a,2,g.FLOAT,false,0,0);
+ ims.forEach((im,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);for(const[k,v]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR]])g.texParameteri(g.TEXTURE_2D,k,v);g.uniform1i(g.getUniformLocation(pr,'AHZ'[i]),i)});
+ for(const k of'RLMOTFQD')U[k]=g.getUniformLocation(pr,k);gl=g;cv.addEventListener('webglcontextlost',()=>{gl=null;sec.classList.remove('live')});if(raf)cancelAnimationFrame(raf);draw(performance.now());sec.classList.add('live')}catch(e){console.warn('Still picture in use',e)}})();
+
+/* The camouflaged device: a plain two-picture lens. */
+{const st=$('.stage'),box=$('#find'),D=[.6438,.5185];let W=1,H=1,R=120,f=.62,on=false,ptr=null,P=null,id=0;
+ const at=(u,v)=>{const ia=16/9,ra=W/H;if(ra<ia){const w=ra/ia;return[(u-(1-w)*f)/w*W,v*H]}const w=ia/ra;return[u*W,(v-(1-w)*.5)/w*H]};
+ const step=now=>{id=0;const d=at(...D),t=now/1000,k=calm?0:Math.max(0,Math.min(1,(Math.cos(t*.5)+.15)/.7)),e=k*k*(3-2*k),g=ptr||[d[0]+e*(W<=820?-W*.36:-W*.20),d[1]-e*H*.16+(calm?0:Math.sin(t*.8)*4)];
+  if(!P||calm)P=[...g];const s=ptr?.2:.05;P=[lerp(P[0],g[0],s),lerp(P[1],g[1],s)];st.style.setProperty('--x',P[0]+'px');st.style.setProperty('--y',P[1]+'px');if(on&&!calm)id=requestAnimationFrame(step)};
+ const go=()=>{if(!id)id=requestAnimationFrame(step)};
+ const rs=new ResizeObserver(()=>{W=st.clientWidth;H=st.clientHeight;f=W<=820?.70:.62;const iw=Math.max(W,H*16/9);R=iw*.118;st.style.setProperty('--r',R+'px');go()});rs.observe(st);
+ box.addEventListener('pointermove',e=>{const b=st.getBoundingClientRect(),y=e.clientY-b.top;if(y<0){ptr=null;return}ptr=[e.clientX-b.left,y-(e.pointerType==='touch'?R*.5:0)];go()});box.addEventListener('pointerleave',()=>{ptr=null;go()});
+ const vi=new IntersectionObserver(([e])=>{on=e.isIntersecting;if(on)go()});vi.observe(st);}
+
+const v=i=>$('#'+i).value.trim(),out=$('#out'),pre=$('#out pre');
+$('#f').addEventListener('submit',e=>{e.preventDefault();pre.textContent=`Name: ${v('who')}\nPhone: ${v('tel')}\nPlantation: ${v('where')}\nTrees: ${v('many')}`;out.hidden=false;out.focus({preventScroll:true});out.scrollIntoView({block:'nearest'})});
+$('#copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy',2400)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
